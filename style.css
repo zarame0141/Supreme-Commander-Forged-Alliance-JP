@@ -50,3 +50,7 @@ footer p{margin:5px 0}
 h1 em{display:block;font:700 .49em/1.25 Arial;letter-spacing:.035em;margin-top:10px}
 .split>*{min-width:0}.gallery{align-items:start}.gallery figure:last-child{grid-column:1/-1}
 @media(max-width:430px){.brand{letter-spacing:0}nav{gap:10px}}
+.series-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.series-links a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px;border:1px solid var(--line,#354656);background:#ffffff04;text-decoration:none;font:bold 18px/1.5 Arial,sans-serif}
+.series-links a:hover,.series-links a:focus-visible{border-color:var(--accent,#ffbb54);background:#ffffff0a}
+.series-links span{font-size:24px;line-height:1}
